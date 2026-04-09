@@ -1,0 +1,12 @@
+streamlit
+langchain
+langgraph
+langchain-google-genai
+python-dotenv
+sqlite3
+requests
+yfinance 
+textblob 
+mcp
+plotly
+streamlit-autorefresh
